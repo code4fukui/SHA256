@@ -1,22 +1,18 @@
 # SHA256.js
 
-A simple SHA-256 hash functions for JavaScript ES modules supports UTF-8 encoding for browsers and Deno. (using [Web Crypto API](https://developer.mozilla.org/ja/docs/Web/API/Web_Crypto_API), can't use on not SSL & Chrome, if you want use [sha256-es](https://github.com/taisukef/sha256-es))
+> 日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-## Other platform
+A simple SHA-256 hash function for JavaScript ES modules that supports UTF-8 encoding for browsers and Deno. It uses the [Web Crypto API](https://developer.mozilla.org/ja/docs/Web/API/Web_Crypto_API), but cannot be used on non-SSL and non-Chrome environments.
 
-on Node.js [js-sha256](https://www.npmjs.com/package/js-sha256)  
-on C# [SHA256 class](https://docs.microsoft.com/ja-jp/dotnet/api/system.security.cryptography.sha256?view=net-6.0)  
-on Python3 [hashlib](https://docs.python.org/ja/3/library/hashlib.html)  
-on Ruby [SHA256 class](https://docs.ruby-lang.org/ja/latest/class/OpenSSL=3a=3aDigest=3a=3aSHA256.html)  
-on PHP [hash](https://www.php.net/manual/ja/function.hash.php)  
-
-## Sample
-
-- [csvhash (CSVの指定項目SH256ハッシュ化変換)](https://code4fukui.github.io/csvhash/)
+## Features
+- Supports UTF-8 encoding
+- Uses the Web Crypto API for efficient hashing
+- Simple and lightweight API
 
 ## Usage
 
-You could use like this:
+To use the SHA-256 hash function, import the `SHA256` object and call the `digest` method:
+
 ```js
 import { SHA256 } from "https://code4fukui.github.io/SHA256/SHA256.js";
 
@@ -30,3 +26,17 @@ Uint8Array(32) [
 ]
 */
 ```
+
+## Alternatives
+
+The following alternatives are available for other platforms:
+
+- **Node.js**: [js-sha256](https://www.npmjs.com/package/js-sha256)
+- **C#**: [SHA256 class](https://docs.microsoft.com/ja-jp/dotnet/api/system.security.cryptography.sha256?view=net-6.0)
+- **Python3**: [hashlib](https://docs.python.org/ja/3/library/hashlib.html)
+- **Ruby**: [SHA256 class](https://docs.ruby-lang.org/ja/latest/class/OpenSSL=3a=3aDigest=3a=3aSHA256.html)
+- **PHP**: [hash](https://www.php.net/manual/ja/function.hash.php)
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
